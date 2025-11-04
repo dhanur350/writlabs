@@ -1,0 +1,18 @@
+.input-container {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+
+  .input-label {
+    padding-bottom: 4px;
+  }
+
+  input {
+    padding: 8px;
+    border-radius: 8px;
+  }
+
+  .input-errors {
+    color: red;
+  }
+}

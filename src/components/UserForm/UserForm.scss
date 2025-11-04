@@ -1,0 +1,17 @@
+.user-form-container {
+  display: flex;
+  flex-direction: column;
+  width: fit-content;
+
+  .submit-button{
+    padding: 1rem;
+    border-radius: 8px;
+    margin-top: 1rem;
+  }
+
+  .input-form {
+    padding-bottom: 1rem;
+  }
+}
+
+

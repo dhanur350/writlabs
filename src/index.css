@@ -1,0 +1,7 @@
+.base-container {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  position: relative;
+}
+
